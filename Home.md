@@ -2,7 +2,7 @@ Welcome to the nx-mono-repo wiki!
 
 Initial setup (first part assumes a new computer):
 
-Install Git or your Git tool  
+Install Git or your Git tool of preference
 Git Extensions:  
 http://gitextensions.github.io/
 
