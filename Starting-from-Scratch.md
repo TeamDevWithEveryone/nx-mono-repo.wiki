@@ -1,4 +1,4 @@
-Initial setup (first part assumes a new computer):
+Initial setup (first part assumes a new computer, if you already Angular projects or Nx workspace you can skip steps):
 
 Install Git or your Git tool of preference
 Git Extensions:  
