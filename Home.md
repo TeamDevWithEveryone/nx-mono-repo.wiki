@@ -12,12 +12,12 @@ https://nodejs.org/en/download/
 Install VS Code  
 https://code.visualstudio.com/download
 
-Install Yarn
+Install Yarn  
 `npm install --global yarn`
 
-Install Nx
-npx create-nx-workspace --preset=angular
+Install Nx  
+npx create-nx-workspace --preset=angular  
 https://nx.dev/latest/angular/getting-started/intro
 
-Set up .gitignore
-One option - https://github.com/angular/angular/blob/master/.gitignore
+Set up .gitignore  
+One option: https://github.com/angular/angular/blob/master/.gitignore
