@@ -16,8 +16,12 @@ Install Yarn
 `npm install --global yarn`
 
 Install Nx  
-npx create-nx-workspace --preset=angular  
+npx create-nx-workspace
 https://nx.dev/latest/angular/getting-started/intro
+
+Install Nx CLI globally  
+`yarn global add nx`
+
 
 Set up .gitignore  
 One option: https://github.com/angular/angular/blob/master/.gitignore
