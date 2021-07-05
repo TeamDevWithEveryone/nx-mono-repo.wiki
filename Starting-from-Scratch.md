@@ -22,3 +22,6 @@ Install Nx CLI globally
 
 Set up .gitignore  
 One option: https://github.com/angular/angular/blob/master/.gitignore
+
+Add storybook  
+`yarn add --dev @nrwl/storybook`
