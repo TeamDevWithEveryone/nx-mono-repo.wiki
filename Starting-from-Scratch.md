@@ -24,4 +24,5 @@ Set up .gitignore
 One option: https://github.com/angular/angular/blob/master/.gitignore
 
 Add storybook  
+https://nx.dev/latest/angular/storybook/overview  
 `yarn add --dev @nrwl/storybook`
