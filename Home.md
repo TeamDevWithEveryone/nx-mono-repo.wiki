@@ -16,7 +16,7 @@ Install Yarn
 `npm install --global yarn`
 
 Install Nx  
-npx create-nx-workspace
+`npx create-nx-workspace`  
 https://nx.dev/latest/angular/getting-started/intro
 
 Install Nx CLI globally  
