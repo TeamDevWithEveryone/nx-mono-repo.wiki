@@ -13,7 +13,7 @@ Install VS Code
 https://code.visualstudio.com/download
 
 Install Yarn
-npm install --global yarn
+`npm install --global yarn`
 
 Install Nx
 npx create-nx-workspace --preset=angular
