@@ -18,7 +18,7 @@ Install Nx
 https://nx.dev/latest/angular/getting-started/intro
 
 Install Nx CLI globally  
-`yarn global add nx`
+`npm i -g @nrwl/cli`
 
 Set up .gitignore  
 One option: https://github.com/angular/angular/blob/master/.gitignore
